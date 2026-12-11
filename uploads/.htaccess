@@ -1,0 +1,6 @@
+# منع تنفيذ أي سكربت داخل مجلد الصور
+php_flag engine off
+RemoveHandler .php .phtml .php3 .php5 .php7 .phps
+<FilesMatch "(?i)\.(php|phtml|php\d)$">
+  Require all denied
+</FilesMatch>
